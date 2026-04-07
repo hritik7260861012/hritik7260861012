@@ -44,12 +44,9 @@
 ### 📊 GitHub Stats:
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hritik7260861012&show_icons=true&theme=tokyonight" />
+  <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=hritik7260861012&layout=compact&theme=tokyonight" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hritik7260861012&theme=tokyonight" />
