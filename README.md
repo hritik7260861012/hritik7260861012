@@ -26,7 +26,7 @@
 
 📧 Email: ritiksingh53753@gmail.com  
 
-🌐 Portfolio: https://hritik-fawn.vercel.app/
+🌐 Portfolio: https://hritik-singh.vercel.app/
 
 </td>
 </tr>
